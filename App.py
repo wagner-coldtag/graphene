@@ -62,7 +62,7 @@ RESULTADOS = {
 # Quiz
 XRAY_A = MEDIA / "xray_pristino.jpg"
 XRAY_B = MEDIA / "xray_vacancia.jpg"
-PERGUNTA = "Qual das duas estruturas apresenta melhor desempenho mecânico?"
+PERGUNTA = "Qual das duas estruturas apresenta maior resistência mecânica?"
 ALTERNATIVAS = {
     "A": "A estrutura 1",
     "B": "A estrutura 2",
@@ -71,11 +71,9 @@ ALTERNATIVAS = {
 RESPOSTA_CORRETA = "A"  # troque se quiser
 
 FEEDBACK = {
-    "A": "Exatamente! A produção de vacâncias reduz a resistência "
-         "mecânica do material",
-    "B": "Cuidado, uma vacância costuma ser um ponto fraco, não um ganho.",
-    "C": "Cuidado, revise os conceitos da aula, sobre o efeito local"
-         " de defeitos sobre as propriedades mecânicas. "
+    "A": "Exatamente! A estrutura mais próxima do grafeno pristino aumenta a resistência do material"
+    "B": "Cuidado, observe o padrão de anéis no centro da estrutura.",
+    "C": "Cuidado, observe atentamente ambas estruturas. Qual a dferença entre elas. "
 
 }
 
