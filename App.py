@@ -54,9 +54,9 @@ CENARIOS = {
 
 # Preencha com os seus numeros (deixe None enquanto nao tiver)
 RESULTADOS = {
-    "Pristino": {"Módulo de Young (GPa)": None, "Resistência (GPa)": 139.5, "Deformação na fratura (%)": 29.6},
-    "Com um defeito (vacância)": {"Módulo de Young (GPa)": None, "Resistência (GPa)": 86, "Deformação na fratura (%)": 13},
-    "Anel inteiro removido": {"Módulo de Young (GPa)": None, "Resistência (GPa)": 79, "Deformação na fratura (%)": 11.6},
+    "Pristino": {"Módulo de Young (GPa)": 820, "Resistência (GPa)": 139.5, "Deformação na fratura (%)": 29.6},
+    "Com um defeito (vacância)": {"Módulo de Young (GPa)": 815, "Resistência (GPa)": 86, "Deformação na fratura (%)": 13},
+    "Anel inteiro removido": {"Módulo de Young (GPa)": 807, "Resistência (GPa)": 79, "Deformação na fratura (%)": 11.6},
 }
 
 # Quiz
@@ -184,7 +184,7 @@ def pagina_quiz():
     # Embaralha a ordem das imagens (uma vez por sessão) para não induzir resposta
     if "ordem" not in st.session_state:
         st.session_state.ordem = random.choice([(0, 1), (1, 0)])
-    imgs = [XRAY_A, XRAY_B]
+    imgs = [XRAY_B, XRAY_A]
     # A ordem fica oculta de propósito: o aluno não sabe qual é a pristina
     col1, col2 = st.columns(2)
     for pos, (col, idx) in enumerate(zip((col1, col2), st.session_state.ordem), start=1):
