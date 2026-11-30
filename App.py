@@ -181,17 +181,19 @@ def pagina_comparacao():
 def pagina_quiz():
     st.title("Observe as duas imagens de microscopia eletrônica de transmissão abaixo.")
 
-    # Embaralha a ordem das imagens (uma vez por sessão) para não induzir resposta
-    if "ordem" not in st.session_state:
-        st.session_state.ordem = random.choice([(0, 1), (1, 0)])
-    imgs = [XRAY_B, XRAY_A]
-    # A ordem fica oculta de propósito: o aluno não sabe qual é a pristina
+    # Ordem fixa: pristino primeiro, vacância depois
+    imgs = [XRAY_A, XRAY_B]
+
     col1, col2 = st.columns(2)
-    for pos, (col, idx) in enumerate(zip((col1, col2), st.session_state.ordem), start=1):
-        with col:
-            mostrar_imagem(imgs[idx], f"Estrutura {pos}")
+
+    with col1:
+        mostrar_imagem(imgs[0], "Estrutura 1")
+
+    with col2:
+        mostrar_imagem(imgs[1], "Estrutura 2")
 
     st.subheader(PERGUNTA)
+
     escolha = st.radio(
         "Escolha uma alternativa:",
         list(ALTERNATIVAS),
@@ -212,8 +214,6 @@ def pagina_quiz():
             st.success(FEEDBACK[r])
         else:
             st.error(FEEDBACK[r])
-
-
 # ----------------------------------------------------------------------------
 # Main
 # ----------------------------------------------------------------------------
