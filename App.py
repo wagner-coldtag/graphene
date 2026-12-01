@@ -54,9 +54,9 @@ CENARIOS = {
 
 # Preencha com os seus numeros (deixe None enquanto nao tiver)
 RESULTADOS = {
-    "Pristino": {"Módulo de Young (GPa)": 820, "Resistência (GPa)": 139.5, "Deformação na fratura (%)": 29.6},
-    "Com um defeito (vacância)": {"Módulo de Young (GPa)": 815, "Resistência (GPa)": 86, "Deformação na fratura (%)": 13},
-    "Anel inteiro removido": {"Módulo de Young (GPa)": 807, "Resistência (GPa)": 79, "Deformação na fratura (%)": 11.6},
+    "Pristino": {"Módulo de Young (GPa)": 820, "Resistência (GPa)": 139,5, "Deformação na fratura (%)": 29,6},
+    "Com um defeito (vacância)": {"Módulo de Young (GPa)": 815, "Resistência (GPa)": 85,9, "Deformação na fratura (%)": 13,0},
+    "Anel inteiro removido": {"Módulo de Young (GPa)": 807, "Resistência (GPa)": 79,2, "Deformação na fratura (%)": 11,6},
 }
 
 # Quiz
