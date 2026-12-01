@@ -60,7 +60,7 @@ RESULTADOS = {
 }
 
 # Quiz
-XRAY_A = MEDIA / "xray_pristino.jpg"
+XRAY_A = MEDIA / "xray_pristino.png"
 XRAY_B = MEDIA / "xray_vacancia.jpg"
 PERGUNTA = "Qual das duas estruturas apresenta maior resistência mecânica?"
 ALTERNATIVAS = {
